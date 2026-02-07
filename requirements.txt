@@ -1,6 +1,9 @@
-# Dev environment
-pip
-autopep8
-
-# App
 flask
+flask_sqlalchemy
+psycopg2-binary
+werkzeug
+flask_jwt_extended
+requests
+beautifulsoup4
+pandas
+flask-cors
